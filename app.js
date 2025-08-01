@@ -60,7 +60,7 @@ function checkAns(idx) {
 function btnPress() {
     let btn = this;
     userFlash(btn);
-    let usercolor = btn.getAttribute("id");  // ✅ FIXED: added `let`
+    let usercolor = btn.getAttribute("id");  
     userSeq.push(usercolor);
     checkAns(userSeq.length - 1);
 }
@@ -74,5 +74,5 @@ function reset() {
     started = false;
     gameSeq = [];
     userSeq = [];
-    level = 0; // ✅ FIXED: removed extra "="
+    level = 0; 
 }
